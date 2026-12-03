@@ -115,7 +115,7 @@ title: "Team"
   gap: 0 2rem;
   margin-top: 1.5rem;
 }
-@media (min-width: 992px) {
+@media (min-width: 768px) {
   .alumni-list {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
     align-items: start;
