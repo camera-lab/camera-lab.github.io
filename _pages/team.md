@@ -207,8 +207,6 @@ title: "Team"
 
 ## Former Members of DISP
 
-[Source: Duke DISP alumni and thesis records](https://disp.duke.edu/people/alumni). A single year may indicate degree completion or a documented roster year; ranges indicate documented membership or appointment periods.
-
 
 | Name                        | Role                  | Year |
 | --------------------------- | --------------------- | ---- |
