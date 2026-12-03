@@ -6,7 +6,7 @@ twitter:
 github: djbrady
 email: dbrady@hku.hk
 scholar: https://scholar.google.com/citations?hl=en&authuser=1&user=CcSZwTsAAAAJ
-web: https://ece.hku.hk/people/dbrady/
+web: https://www.davidbrady.net/
 joined: 2026
 ---
 

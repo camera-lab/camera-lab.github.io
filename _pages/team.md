@@ -76,6 +76,33 @@ title: "Team"
 {% endif %}
 {% endfor %}
 
+{% for profile in site.data.external_members %}
+{% if profile.position contains role %}
+<div class="list-item-people">
+<hr>
+<p class="list-post-title">
+<a href="{{ profile.web }}"><img class="profile-thumbnail" src="{{ site.url }}{{site.baseurl}}/assets/images/member/{{profile.avatar}}" alt="{{ profile.name }}"></a>
+</p>
+<p>
+<a class="name" href="{{ profile.web }}">{{ profile.name }}</a>
+<br>
+<span>{{ profile.position_label }}</span>
+</p>
+<p style="text-align:left;">
+{% if profile.scholar %}
+<a href="{{ profile.scholar }}"><i class="ai ai-google-scholar icon-align-left fa-lg"></i></a>
+{% endif %}
+{% if profile.web %}
+<a href="{{ profile.web }}"><i class="fa fa-globe fa-align-left fa-lg"></i></a>
+{% endif %}
+{% if profile.github %}
+<a href="https://github.com/{{ profile.github }}"><i class="fa fa-github fa-align-left fa-lg"></i></a>
+{% endif %}
+</p>
+</div>
+{% endif %}
+{% endfor %}
+
 {% endif %}
 {% endfor %}
 
