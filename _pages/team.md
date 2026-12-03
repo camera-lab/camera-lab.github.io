@@ -110,8 +110,16 @@ title: "Team"
 
 <style>
 .alumni-list {
-  max-width: 50rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0 2rem;
   margin-top: 1.5rem;
+}
+@media (min-width: 992px) {
+  .alumni-list {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    align-items: start;
+  }
 }
 .alumni-list h2 {
   margin-top: 1.25rem;
@@ -134,7 +142,8 @@ title: "Team"
 }
 </style>
 
-<div class="alumni-list" markdown="1">
+<div class="alumni-list">
+<div class="alumni-column" markdown="1">
 
 ## Former Members of Arizona Camera Lab
 
@@ -146,6 +155,36 @@ title: "Team"
 | [Gordon Hageman]({{ '/team/gordon_hageman' | relative_url }})   | Graduate Student | 2022      |
 | [Shengtai Zhu]({{ '/team/shengtai_zhu' | relative_url }})     | Graduate Student | 2023–2026 |
 
+## Former Members of Photonic Systems Group
+
+
+
+| Name                         | Role / Degree | Year |
+| ---------------------------- | ------ | ---- |
+| Eric Abbott                  | M.Sc   |      |
+| Dr. Michal Balberg           | Ph.D.  |      |
+| [Dr. George Barbastathis](https://ilpstex.mit.edu/content/faculty-profiles/george-barbastathis) | Postdoctoral Researcher (UIUC) |  |
+| Dr. Scott Basinger           | Ph.D.  | 1996 |
+| Colin Byrne                  |        |      |
+| Dr. Geng-Sheng (Alan) Chen   | Ph.D.  | 1993 |
+| Dr. Matt Fetterman           | Ph.D.  |      |
+| Jason Gallicchio             |        |      |
+| Dr. Junpeng Guo              | Ph.D.  | 1998 |
+| Dr. Kent Hill                | Ph.D.  | 1995 |
+| Dr.  Jose Jimenez            | Ph.D.  |      |
+| Dr. Andrew J. (A.J.) Johnson | Ph.D.  |      |
+| Dr. Hai Lin                  | Ph.D.  |      |
+| Dr. Daniel Marks             | Ph.D.  | 2001 |
+| Dr. Rick Morrison            | Ph.D.  |      |
+| Dr. Ken Purchase             | Ph.D.  | 1998 |
+| Andrew Rittgers              |        |      |
+| Ronald Stack                 |        |      |
+| Marc Talbot                  |        |      |
+| Dr. Richard Tarkka           | Ph.D.  |      |
+| Dr. Remy Tumbar              | Ph.D.  | 2001 |
+
+</div>
+<div class="alumni-column" markdown="1">
 
 ## Former Members of DISP
 
@@ -210,33 +249,5 @@ title: "Team"
 | Dr. Yunhui Zheng            |                       | 2005 |
 | Zhaochun Xu                 |                       |      |
 
-
-## Former Members of Photonic Systems Group
-
-
-
-| Name                         | Role / Degree | Year |
-| ---------------------------- | ------ | ---- |
-| Eric Abbott                  | M.Sc   |      |
-| Dr. Michal Balberg           | Ph.D.  |      |
-| [Dr. George Barbastathis](https://ilpstex.mit.edu/content/faculty-profiles/george-barbastathis) | Postdoctoral Researcher (UIUC) |  |
-| Dr. Scott Basinger           | Ph.D.  | 1996 |
-| Colin Byrne                  |        |      |
-| Dr. Geng-Sheng (Alan) Chen   | Ph.D.  | 1993 |
-| Dr. Matt Fetterman           | Ph.D.  |      |
-| Jason Gallicchio             |        |      |
-| Dr. Junpeng Guo              | Ph.D.  | 1998 |
-| Dr. Kent Hill                | Ph.D.  | 1995 |
-| Dr.  Jose Jimenez            | Ph.D.  |      |
-| Dr. Andrew J. (A.J.) Johnson | Ph.D.  |      |
-| Dr. Hai Lin                  | Ph.D.  |      |
-| Dr. Daniel Marks             | Ph.D.  | 2001 |
-| Dr. Rick Morrison            | Ph.D.  |      |
-| Dr. Ken Purchase             | Ph.D.  | 1998 |
-| Andrew Rittgers              |        |      |
-| Ronald Stack                 |        |      |
-| Marc Talbot                  |        |      |
-| Dr. Richard Tarkka           | Ph.D.  |      |
-| Dr. Remy Tumbar              | Ph.D.  | 2001 |
-
+</div>
 </div>
