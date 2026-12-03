@@ -89,6 +89,9 @@ title: "Team"
 <span>{{ profile.position_label }}</span>
 </p>
 <p style="text-align:left;">
+{% if profile.email %}
+<a href="mailto:{{ profile.email }}" aria-label="Email {{ profile.name | escape }}"><i class="fa fa-envelope fa-lg" aria-hidden="true"></i></a>
+{% endif %}
 {% if profile.scholar %}
 <a href="{{ profile.scholar }}"><i class="ai ai-google-scholar icon-align-left fa-lg"></i></a>
 {% endif %}
