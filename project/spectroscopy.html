@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project</title>
+  <meta name="description"
+    content="Project">
+  <link rel="stylesheet" href="https://camera-lab.github.io/assets/css/main.css">
+  <link rel="canonical" href="https://camera-lab.github.io/project/spectroscopy">
+  <link rel="shortcut icon" type="image/x-icon" href="https://camera-lab.github.io/assets/images/favicon.ico">
+
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="https://camera-lab.github.io/assets/fonts/font-awesome/css/font-awesome.min.css">
+  
+  <script type="text/x-mathjax-config">
+    MathJax.Hub.Config({
+      tex2jax: {
+        skipTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
+        inlineMath: [['$','$']]
+      }
+    });
+  </script>
+  <script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript">
+  </script>
+
+  <script>
+    function ShowOrHide(select='inpress') {
+        // var elem = document.getElementById("btn");
+        var x = document.getElementById('inpress');
+        var y = document.getElementById('byyear');
+        var z = document.getElementById('bytype');
+        var w = document.getElementById('bytalk');
+        var u = document.getElementById('bydiscip');
+
+
+        var x_btn = document.getElementById("btn_inpress");
+        var y_btn = document.getElementById("btn_byyear");
+        var z_btn = document.getElementById("btn_bytype");
+        var w_btn = document.getElementById("btn_bytalk");
+        var u_btn = document.getElementById("btn_bydiscip");
+
+
+        // document.getElementById(select).display='block';
+        // document.getElementById("btn_"+select).disabled=true;
+
+        if (select == 'inpress') {          
+            x.style.display = 'block';
+            x_btn.disabled = true; 
+            y.style.display = 'none';
+            y_btn.disabled = false;   
+            z.style.display = 'none';
+            z_btn.disabled = false;   
+            w.style.display = 'none';
+            w_btn.disabled = false;   
+            u.style.display = 'none';
+            u_btn.disabled = false;  
+            // elem.innerHTML = typetxt;
+        } else if (select == 'byyear'){          
+            x.style.display = 'none';
+            x_btn.disabled = false;  
+            y.style.display = 'block';
+            // y_btn.closest('li').addClass('active');   
+            y_btn.disabled = true;
+            z.style.display = 'none';
+            z_btn.disabled = false;  
+            w.style.display = 'none';
+            w_btn.disabled = false;  
+            u.style.display = 'none';
+            u_btn.disabled = false;   
+            // elem.innerHTML = yeartxt;
+        } else if (select == 'bytype'){          
+            x.style.display = 'none';
+            x_btn.disabled = false;  
+            y.style.display = 'none';
+            y_btn.disabled = false;  
+            z.style.display = 'block';
+            z_btn.disabled = true;
+            // z_btn.parents('li').addClass('active').siblings().removeClass('active'); 
+            w.style.display = 'none';
+            w_btn.disabled = false;   
+            u.style.display = 'none';
+            u_btn.disabled = false;  
+        }
+        else if (select == 'bytalk'){          
+            x.style.display = 'none';
+            x_btn.disabled = false;  
+            y.style.display = 'none';
+            y_btn.disabled = false;  
+            z.style.display = 'none';
+            z_btn.disabled = false;
+            w.style.display = 'block';
+            w_btn.disabled = true;  
+            u.style.display = 'none';
+            u_btn.disabled = false;  
+        }
+        else if (select == 'bydiscip'){          
+            x.style.display = 'none';
+            x_btn.disabled = false;  
+            y.style.display = 'none';
+            y_btn.disabled = false;  
+            z.style.display = 'none';
+            z_btn.disabled = false;
+            w.style.display = 'none';
+            w_btn.disabled = false;   
+            u.style.display = 'block';
+            u_btn.disabled = true;   
+        }
+    }
+  </script>
+
+
+  <!-- Google Analytics -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TXGRE1MPLZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TXGRE1MPLZ');
+</script>
+  
+
+
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "l0fyrfksvt");
+</script>
+
+
+
+  <!--  -->
+  <script>
+  (function (i, s, o, g, r, a, m) {
+    i['GoogleAnalyticsObject'] = r;
+    i[r] = i[r] || function () {
+      (i[r].q = i[r].q || []).push(arguments)
+    }, i[r].l = 1 * new Date();
+    a = s.createElement(o),
+      m = s.getElementsByTagName(o)[0];
+    a.async = 1;
+    a.src = g;
+    m.parentNode.insertBefore(a, m)
+  })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+  ga('create', 'UA-56515654-4', 'auto');
+  ga('send', 'pageview');
+</script>
+  <!--  -->
+ 
+
+  <!-- google search --> 
+  <meta name="google-site-verification" content="zA-pyWCSMDUz2guOFMd9WzdV7NSk1GTXBbDOrCN9FN4" />
+
+</head>
+
+
+  <body text-align="justify">
+    
+
+    <div class="navbar navbar-default navbar-fixed-top" role="navigation">
+	<div class="container-fluid">
+		<div class="navbar-header">
+			<button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
+				data-target="#navbar-collapse-1" aria-expanded="false">
+				<span class="sr-only">Toggle navigation</span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+			</button>
+			<a class="navbar-brand" href="https://camera-lab.github.io/">Camera Lab</a>
+		</div>
+		<div class="collapse navbar-collapse" id="navbar-collapse-1">
+			<ul class="nav navbar-nav navbar-right">
+				<li><a href="https://camera-lab.github.io/index">Home</a></li>
+				<li><a href="https://camera-lab.github.io/team">Team</a></li>
+				<li><a href="https://camera-lab.github.io/publications">Publications</a></li>
+				<!-- <li><a href="https://camera-lab.github.io/research">Research</a></li> -->
+				<li><a href="https://camera-lab.github.io/project">Projects</a></li>
+				<li><a href="https://camera-lab.github.io/courses">Courses</a></li>				
+
+			</ul>
+		</div>
+	</div>
+</div>
+
+
+    <div class="container-fluid">
+      <div class="row">
+        <div id="gridid" class="col-sm-12">
+  <h2 id="spectroscopy">Spectroscopy</h2>
+
+<p>Img1Img2Img3Img4Img5Img6</p>
+
+<p>DISP MOLECULAR IMAGING PROJECT<br />
+The goal of the DISP Molecular Imaging Group is to combine optical sensing techniques such as Raman spectroscopy with computational optical sensing methodologies to create innovative systems with higher performance, lower cost, and/or lower volume.</p>
+
+<p>Size of latest prototype system</p>
+
+<p>Cutaway view of prototype system</p>
+
+<p>Prototype Cuvette Raman MMS Spectrometer</p>
+
+<p>Prototype Tissue Raman MMS Spectrometer</p>
+
+<p>HIGH ETENDUE RAMAN SYSTEM<br />
+The primary objective of this proposal is to develop compact, reasonable cost BAC (Blood Alcohol Concentration) monitors for continuous real-time measurement. With funding from the National Institute on Alcohol Abuse and Alcoholism, we have built a non-invasive in-vivo blood alcohol (and other blood constituents) optical detection protocol based on Hadamard-mask multiple-channel Raman spectrometer. This device will outperform conventional slit-based Raman spectrometer by overcoming the interference of scattering (by Hadamard-coded mask) and fluorescence (multi-excitation and proper algorithm). The BAC sensors we envision require physical contact between the measurement system and the subject, but other than this tactile requirement we expect to achieve extremely flexible and deployable instruments. We believe that it will ultimately be possible to build a Raman instrument with system volume of 10 cubic cm or less and weight of 5 kg or less that can directly sample BAC with data acquisition times below 5 seconds. These instruments will log and communicate data telemetrically and operate autonomously. They will be able to audibly demand subject attention, to biometrically verify compliance and to log noncompliance.</p>
+
+<p>In order to optically sense alcohol through Raman spectroscopy in human tissue, high performance systems are needed to extract the weak Raman signals. The DISP group constructs completely custom systems with many off-the-shelf components that use computational optical sensing to allow for performance greater than that of off-the-shelf systems.  Multiple prototypes have been constructed as shown to the right and below.  The size, cost, resolution, and complexity of the total system are optimized to make a spectrometer that is best suited to the problem at hand.</p>
+
+<p>Effective integration of sensing and processing requires both advanced sensor head processing and intelligent integration of sensing and processing networks. This program will be managed by the DISP group at Duke. DISP is an acronym both for the Duke Integrated Sensing and Processing program and for the Duke Information Spaces Project. This dual perspective allows us to consider both advanced sensor heads, as in the holographic Raman sensors described above, and advanced telemetry and digital analysis tools. In the context of this program sensor space design includes:</p>
+
+<p>Auxiliary sensors Auxiliary data, including pulse and pulse oximetry, blood pressure, biometric verification and identification and mid-IR characterization of alcohol vapors in the sensor environment will be advantageous for both clinical and research applications. DISP has experience with most of relevant sensors and is actively developing advanced biometric and blood sensors.<br />
+Telemetry and data management Over the early phases of this project Raman BAC sensors will be macroscopic. We anticipate that early sensors will be graspable, demanding a periodic touch for BAC characterization. These sensors will be managed via embedded wireless communication systems using 3G cellular and Wi-Fi standard communications. DISP has considerable experience in embedded processor and communications development for computational sensors.<br />
+Clinical testing and integration The clinical alcohol research program at Duke is located on the VA medical campus approximately 1.5 city blocks from the engineering school. We propose to exploit this proximity by early prototype and network deployment and by continuous integration of human factors in engineering development.<br />
+Spectral diversity filters are also being investigated as a way to create a spectrometer with a compact size and high etendue.; Non-uniform photonic crystals have been demonstrated as a way of creating such a compact spectrometer.  A color photo of the crystals is shown below.  At Photonics West 2004, the DISP group partnered with Newport Corporation to highlight Multimodal Multiplex Spectroscopy and Newport’s equipment.</p>
+
+<p>BENEFITS<br />
+Non-uniform photonic crystals under white light illumination<br />
+Non-uniform photonic crystals under white light illumination</p>
+
+<p>Improved ease and accuracy of blood ethanol determinations will have immense impact in three areas - research, clinical work and prevention, and law enforcement and compliance monitoring. At present blood ethanol determinations are either made through direct chemical analysis or are estimated based on breath samples. Each of these approaches, while generally accurate, has distinct disadvantages that limit their utility.</p>
+
+<p>An optically-based measurement system would have distinct advantages. For example, it would eliminate the need for chemical analysis of blood plasma, thus eliminating the need for invasive sampling and analytical delays. Similarly, the breath analysis systems are limited because residual oral ethanol during the first 15 minutes after drinking contaminates the breath sample as does regurgitated ethanol vapor from the stomach. Thus, breath systems are of little use in studies of early pharmacokinetics, and are vulnerable to contamination.</p>
+
+<p>Photonics West 2004 Demonstration<br />
+Photonics West 2004 Demonstration</p>
+
+<p>Optical ethanol measurement will enable continuous monitoring in the absence of the need for blood or breath samples. Blood ethanol assessments could thus be conducted continuously in naturalistic research settings or in the real world as an informational adjunct to clinical treatment or compliance monitoring. The continuous and non-invasive nature of the sampling would also be applicable in emergency medical environments where it could be used to assess the rising or falling nature of a patient’s blood ethanol concentration.</p>
+
+<p>Raman devices could open significant new research opportunities. For example, with current technologies it is very difficult to accurately assess the acute rising phase of the blood ethanol curve on a continuous basis. It is possible that the initial rising phase of the BEC curve could be predictive of the ultimate peak of that curve and thus be valuable in both clinical and experimental pharmacokinetic studies. There could also be a relationship between such initial pharmacokinetics and the probability of an individual developing alcohol abuse disorder or addiction. Non-invasive, continuous monitoring devices could significantly enhance the development of research programs to address such issues.</p>
+
+</div>
+
+
+        <script type="text/javascript">
+          // revert publication list number
+          var olists = document.getElementsByTagName('ol');
+          for (var i = 0; i < olists.length; i++) { 
+            // if (!olists[i].className.match(/\breversed\b/)) 
+            //   continue; 
+            var items = olists[i].getElementsByTagName('li'); 
+            for(var j = 0; j < items.length; j++) {
+               items[j].setAttribute("value", items.length - j); 
+            } 
+          }
+
+      </script>
+      </div>
+    </div>
+
+    
+<footer class="sticky-bottom mt-5">
+  <div class="container" style="text-align:center;">
+    &copy; Copyright 2019 - 2026, Camera Lab
+    <br>
+    Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and <a href="https://github.com/inukshuk/jekyll-scholar" target="_blank">Jekyll Scholar</a>
+
+    
+    | Last updated in December, 2026
+    
+  </div>
+</footer>
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+<script src="https://camera-lab.github.io/assets/js/bootstrap.min.js"></script>
+
+
+  </body>
+
+</html>
