@@ -210,9 +210,9 @@ title: "Team"
 
 | Name                        | Role                  | Year |
 | --------------------------- | --------------------- | ---- |
-| [Chengyu Wang]({{ '/team/chengyu_wang' | relative_url }})                | Graduate Student      | 2017–2022 |
-| [Qian Huang]({{ '/team/qian_huang' | relative_url }})                  | Graduate Student      | 2018–2022 |
-| [Minghao Hu]({{ '/team/minghao_hu' | relative_url }})                  | Graduate Student      | 2018–2023 |
+| [Dr. Chengyu Wang]({{ '/team/chengyu_wang' | relative_url }})                | Graduate Student      | 2017–2022 |
+| [Dr. Qian Huang]({{ '/team/qian_huang' | relative_url }})                  | Graduate Student      | 2018–2022 |
+| [Dr. Minghao Hu]({{ '/team/minghao_hu' | relative_url }})                  | Graduate Student      | 2018–2023 |
 | Steve Feller                | AWARE project manager |      |
 | Leah Goldsmith              | group administrator   |      |
 | Dr. Mehadi Hassan | Ph.D. | 2017 |
