@@ -5,17 +5,17 @@
     "authors": "A Bandyopadhyay, H Yuan, WJ Padilla, DJ Brady, HG Roskos",
     "venue": "IEEE Transactions on Terahertz Science and Technology, 2026",
     "year": "2026",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:TiLqlu47W2oC",
+    "url": "https://doi.org/10.1109/TTHZ.2026.3737223",
     "type": "journal",
     "code": ""
   },
   {
     "id": "scholar-ecdf7d81a775",
     "title": "Gaussian-splatting ptychography via explicit and interpretable primitives",
-    "authors": "Q Zhao, Z Hong, D Brady, C Yang, A Maiden, Z Zheng, R Wang, D Gage, ...",
+    "authors": "Qianhao Zhao, Zhixuan Hong, David Brady, Changhuei Yang, Andrew Maiden, Zhongtian Zheng, Ruihai Wang, Daniel Gage, Mary Lipton, Christopher Anderton, Arunima Bhattacharjee, Guoan Zheng",
     "venue": "arXiv preprint arXiv:2609.14891, 2026",
     "year": "2026",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:YXPZ0dOdYS4C",
+    "url": "https://arxiv.org/abs/2609.14891",
     "type": "preprint",
     "code": ""
   },
@@ -23,19 +23,19 @@
     "id": "scholar-2d496928facc",
     "title": "Integrated holographic vector matrix multipliers",
     "authors": "DJ Brady, A Van Rynbach, D Psaltis",
-    "venue": "Optics Express 34 (15), 28187-28204, 2026",
+    "venue": "Optics Express 34 (15), 28187–28204, 2026",
     "year": "2026",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:NObE97JSLecC",
+    "url": "https://doi.org/10.1364/oe.607430",
     "type": "journal",
     "code": ""
   },
   {
     "id": "scholar-47fccadd8aa0",
     "title": "Physical sampling for computational photography",
-    "authors": "N Chen, DJ Brady",
-    "venue": "Reports on Progress in Physics 89 (7), 076401, 2026",
+    "authors": "Ni Chen, David J. Brady",
+    "venue": "Reports on Progress in Physics 89 (7), 2026",
     "year": "2026",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:dHRcJqc9SEQC",
+    "url": "https://doi.org/10.1088/1361-6633/ae855b",
     "type": "journal",
     "code": ""
   },
@@ -43,9 +43,9 @@
     "id": "scholar-99ff0dea5adb",
     "title": "Video-rate gigapixel ptychography via space-time neural field representations",
     "authors": "R Wang, Q Zhao, Z Hong, Q Ma, T Wang, L Jiang, L Yang, S Jiang, ...",
-    "venue": "Nature Communications, 2026",
+    "venue": "Nature Communications 17, 8149, 2026",
     "year": "2026",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:3wLP7v6BnpwC",
+    "url": "https://doi.org/10.1038/s41467-026-75092-8",
     "type": "journal",
     "code": ""
   },
@@ -55,7 +55,7 @@
     "authors": "DJ Brady, G Nero",
     "venue": "arXiv preprint arXiv:2606.18492, 2026",
     "year": "2026",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:dBzKUGQurMsC",
+    "url": "https://arxiv.org/abs/2606.18492",
     "type": "preprint",
     "code": ""
   },
@@ -72,20 +72,20 @@
   {
     "id": "scholar-aa549f8021b0",
     "title": "Space-time imaging",
-    "authors": "J Skowroneka",
-    "venue": "Multidimensional Signal Processing 54, 119, 2026",
+    "authors": "James Skowronek, Felipe Guzmán, N. Díaz, Esteban Vera, David Brady",
+    "venue": "Handbook of Statistics 54, 119–145, 2026",
     "year": "2026",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:C-SEpTPhZ1wC",
-    "type": "journal",
+    "url": "https://doi.org/10.1016/bs.host.2026.03.004",
+    "type": "book",
     "code": ""
   },
   {
     "id": "scholar-1aa76318ecb2",
     "title": "Snapshot 3D and texture imaging with structured illumination",
     "authors": "Z Dong, PD Huang, X Wang, DJ Brady, CC Sun",
-    "venue": "Optics Express 34 (9), 17125-17147, 2026",
+    "venue": "Optics Express 34 (9), 17125–17147, 2026",
     "year": "2026",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:0klj8wIChNAC",
+    "url": "https://doi.org/10.1364/oe.589955",
     "type": "journal",
     "code": ""
   },
@@ -93,9 +93,9 @@
     "id": "scholar-91f38b8b3509",
     "title": "Polarization unlocks scene-level 3D imaging",
     "authors": "D Brady",
-    "venue": "Opto-Electronic Advances 9 (4), 2026",
+    "venue": "Opto-Electronic Advances 9 (4), 260058, 2026",
     "year": "2026",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:z-B63o8J19IC",
+    "url": "https://doi.org/10.29026/oea.2026.260058",
     "type": "journal",
     "code": ""
   },
@@ -103,9 +103,9 @@
     "id": "scholar-bde4acbab7d6",
     "title": "Integrated metaoptics for super-resolved imaging",
     "authors": "DJ Brady",
-    "venue": "Ultra-High-Definition Imaging Systems IX 13916, 59-69, 2026",
+    "venue": "Proceedings of SPIE 13916, 2026",
     "year": "2026",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:4pF9x-cDGsoC",
+    "url": "https://doi.org/10.1117/12.3082013",
     "type": "conference",
     "code": ""
   },
@@ -113,9 +113,9 @@
     "id": "scholar-ca55946409c9",
     "title": "Low latency streaming from a multicamera array to a UHD display wall",
     "authors": "G Hageman, A Al-Ghazwi, DJ Brady",
-    "venue": "Ultra-High-Definition Imaging Systems IX 13916, 47-50, 2026",
+    "venue": "Proceedings of SPIE 13916, 2026",
     "year": "2026",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:x8G803Bi31IC",
+    "url": "https://doi.org/10.1117/12.3082258",
     "type": "conference",
     "code": ""
   },
@@ -123,9 +123,29 @@
     "id": "scholar-26b0fcc83a18",
     "title": "Radiometric sensitivity and resolution of synthetic tracking imaging for orbital debris monitoring",
     "authors": "H Bahcivan, GC Hageman, DJ Brady",
-    "venue": "Optics Express 34 (3), 4036-4053, 2026",
+    "venue": "Optics Express 34 (3), 4036–4053, 2026",
     "year": "2026",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:9fRKRCJz75UC",
+    "url": "https://doi.org/10.1364/oe.586248",
+    "type": "journal",
+    "code": ""
+  },
+  {
+    "id": "scholar-00f33e5cb8e7",
+    "title": "Sparse transformer for ultra-sparse sampled video compressive sensing",
+    "authors": "M Cao, S Zheng, L Wang, Z Chen, D Brady, X Yuan",
+    "venue": "IEEE Transactions on Multimedia 28, 1730–1743, 2026",
+    "year": "2026",
+    "url": "https://doi.org/10.1109/TMM.2025.3639993",
+    "type": "journal",
+    "code": ""
+  },
+  {
+    "id": "scholar-92c13c9c894c",
+    "title": "Emerging coding methods for computational imaging: a new era of visual perception",
+    "authors": "Xin Yuan, David Brady, Enrique Tajahuerce, Jinli Suo, Jinyang Liang, Liang Gao, Ni Chen",
+    "venue": "Advanced Imaging 3 (2), 2026",
+    "year": "2026",
+    "url": "https://doi.org/10.3788/ai.2026.00001",
     "type": "journal",
     "code": ""
   },
@@ -137,16 +157,6 @@
     "year": "2025",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:q82PccF7nXcC",
     "type": "book",
-    "code": ""
-  },
-  {
-    "id": "scholar-00f33e5cb8e7",
-    "title": "Sparse transformer for ultra-sparse sampled video compressive sensing",
-    "authors": "M Cao, S Zheng, L Wang, Z Chen, D Brady, X Yuan",
-    "venue": "IEEE Transactions on Multimedia, 2025",
-    "year": "2025",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:xEMdJR0kL_sC",
-    "type": "journal",
     "code": ""
   },
   {
@@ -6087,16 +6097,6 @@
     "year": "Undated",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&cstart=600&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:GDem9OnCwu8C",
     "type": "other",
-    "code": ""
-  },
-  {
-    "id": "scholar-92c13c9c894c",
-    "title": "Emerging coding methods for computational imaging: a new era of visual perception",
-    "authors": "X Yuan, D Brady, E Tajahuerce, J Suo, J Liang, L Gao, N Cheng",
-    "venue": "Advanced Imaging 3 (2), 0",
-    "year": "Undated",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CcSZwTsAAAAJ&cstart=600&pagesize=100&sortby=pubdate&citation_for_view=CcSZwTsAAAAJ:S_Qw7xXuMuIC",
-    "type": "journal",
     "code": ""
   },
   {
