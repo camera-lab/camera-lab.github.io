@@ -9741,9 +9741,13 @@ a:hover, a:focus, .name:hover, .name:focus { color: var(--hku-ece-green); }
 .navbar-default .navbar-nav > .active > a,
 .navbar-default .navbar-nav > .active > a:hover,
 .navbar-default .navbar-nav > .active > a:focus {
-  color: var(--hku-ece-gold-light);
-  background-color: rgba(0, 0, 0, 0.12);
+  color: #fff;
+  background-color: transparent;
+  text-decoration: underline;
+  text-decoration-color: var(--hku-ece-gold-light);
+  text-underline-offset: 0.3em;
 }
+.navbar-default .navbar-collapse { background-color: var(--hku-ece-green); }
 .navbar-default .navbar-toggle { border-color: var(--hku-ece-gold-light); }
 .navbar-default .navbar-toggle .icon-bar { background-color: #fff; }
 
@@ -9778,10 +9782,9 @@ footer {
 footer a, footer a:visited { color: var(--hku-ece-gold-light); }
 footer a:hover, footer a:focus { color: #fff; }
 
-/* The legacy mobile collapse panel is white; keep light nav links on green. */
+/* Match the mobile menu divider and toggle to the navigation palette. */
 @media (max-width: 767px) {
   .navbar-default .navbar-collapse {
-    background-color: var(--hku-ece-green);
     border-top-color: var(--hku-ece-gold);
   }
 
