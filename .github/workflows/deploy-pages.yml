@@ -31,10 +31,9 @@ jobs:
           bundle install --jobs 4 --retry 3
 
       - name: Build site
-        run: bundle exec jekyll build
+        run: bundle exec jekyll build --url "https://camera-lab.github.io" --baseurl ""
         env:
           JEKYLL_ENV: production
-          PAGES_REPO_NWO: camera-lab/camera-lab.github.io
 
       - name: Publish gh-pages branch
         uses: peaceiris/actions-gh-pages@v4
