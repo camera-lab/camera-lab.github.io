@@ -9777,3 +9777,16 @@ footer {
 }
 footer a, footer a:visited { color: var(--hku-ece-gold-light); }
 footer a:hover, footer a:focus { color: #fff; }
+
+/* The legacy mobile collapse panel is white; keep light nav links on green. */
+@media (max-width: 767px) {
+  .navbar-default .navbar-collapse {
+    background-color: var(--hku-ece-green);
+    border-top-color: var(--hku-ece-gold);
+  }
+
+  .navbar-default .navbar-toggle:hover,
+  .navbar-default .navbar-toggle:focus {
+    background-color: var(--hku-ece-teal);
+  }
+}
