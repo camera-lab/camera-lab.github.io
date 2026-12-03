@@ -170,12 +170,12 @@ title: "Team"
 
 | Name             | Role             | Year      |
 | ---------------- | ---------------- | --------- |
-| Dr. Greg Nero        | Graduate Student | 2020–2025 |
-| Dr. Zhipeng Dong     | Graduate Student | 2021–2026 |
-| Dr. Xiao Wang        | Graduate Student | 2021–2026 |
-| Gordon Hageman   | Graduate Student | 2022      |
-| Dr. Shengtai Zhu     | Graduate Student | 2023–2026 |
-| Dr. Ni Chen | Research Faculty | 2024 |
+| [Dr. Greg Nero]({{ '/team/greg_nero' | relative_url }})        | Graduate Student | 2020–2025 |
+| [Dr. Zhipeng Dong]({{ '/team/zhipeng_dong' | relative_url }})     | Graduate Student | 2021–2026 |
+| [Dr. Xiao Wang]({{ '/team/xiao_wang' | relative_url }})        | Graduate Student | 2021–2026 |
+| [Gordon Hageman]({{ '/team/gordon_hageman' | relative_url }})   | Graduate Student | 2022      |
+| [Dr. Shengtai Zhu]({{ '/team/shengtai_zhu' | relative_url }})     | Graduate Student | 2023–2026 |
+| [Dr. Ni Chen](https://ni-chen.github.io/) | Research Faculty | 2024 |
 
 ## Former Members of Photonic Systems Group
 
@@ -184,14 +184,14 @@ title: "Team"
 | Name                         | Role / Degree | Year |
 | ---------------------------- | ------ | ---- |
 | Eric Abbott                  | M.Sc   |      |
-| Dr. Michal Balberg | Postdoc | 1998–2001 |
-| Dr. George Barbastathis | Postdoc | 1997–1999 |
+| [Dr. Michal Balberg](https://stg.ric.org.il/wp-content/uploads/2020/11/Michal_Balberg_CV_Nov2020_publish.pdf) | Postdoc | 1998–2001 |
+| [Dr. George Barbastathis](https://arts.mit.edu/cast/symposia/being-material/participants/george-barbastathis/) | Postdoc | 1997–1999 |
 | Dr. Scott Basinger           | Ph.D.  | 1996 |
 | Colin Byrne                  |        |      |
 | Dr. Geng-Sheng (Alan) Chen   | Ph.D.  | 1993 |
 | Dr. Matt Fetterman           | Ph.D.  |      |
 | Jason Gallicchio             |        |      |
-| Dr. Junpeng Guo              | Ph.D.  | 1998 |
+| [Dr. Junpeng Guo](https://www.uah.edu/nmdc/faculty-staff/junpeng-guo)              | Ph.D.  | 1998 |
 | Dr. Kent Hill                | Ph.D.  | 1995 |
 | Dr.  Jose Jimenez            | Ph.D.  |      |
 | Dr. Andrew J. (A.J.) Johnson | Ph.D.  |      |
@@ -214,9 +214,9 @@ title: "Team"
 
 | Name                        | Role                  | Year |
 | --------------------------- | --------------------- | ---- |
-| Dr. Chengyu Wang                | Graduate Student      | 2017–2022 |
-| Dr. Qian Huang                  | Graduate Student      | 2018–2022 |
-| Dr. Minghao Hu                  | Graduate Student      | 2018–2023 |
+| [Dr. Chengyu Wang]({{ '/team/chengyu_wang' | relative_url }})                | Graduate Student      | 2017–2022 |
+| [Dr. Qian Huang]({{ '/team/qian_huang' | relative_url }})                  | Graduate Student      | 2018–2022 |
+| [Dr. Minghao Hu]({{ '/team/minghao_hu' | relative_url }})                  | Graduate Student      | 2018–2023 |
 | Steve Feller                | AWARE project manager |      |
 | Leah Goldsmith              | group administrator   |      |
 | Dr. Mehadi Hassan | Ph.D. | 2017 |
@@ -227,7 +227,7 @@ title: "Team"
 | Paul Vosburgh               | instrument maker      |      |
 | Dr. Kalyani Krishnamurthy | Postdoc |  |
 | Dr. Jun Niu | Postdoc |  |
-| Dr. Sean Pang | Postdoc |  |
+| [Dr. Sean Pang](https://creol.ucf.edu/wp-content/uploads/sites/2/2018/10/AnnualReport2015.pdf#page=41) | Postdoc |  |
 | Dr. Alex Mrozack | Ph.D. | 2014 |
 | Dr. Evan Chen | Ph.D. | 2015 |
 | Dr. Tsung Han Tsai | Ph.D. | 2016 |
@@ -240,21 +240,21 @@ title: "Team"
 | Dr. David Kittle | Ph.D. | 2013 |
 | Dr. Amar Chawla             | Staff                 |      |
 | Dr. Se Hoon Lim | Ph.D. | 2012 |
-| Dr. Joonku Hahn | Postdoc | 2009–2011 |
+| [Dr. Joonku Hahn](https://research.knu.ac.kr/en/persons/joonku-hahn/) | Postdoc | 2009–2011 |
 | Dr. Kerkil Choi | Postdoc |  |
 | Dr. Ashwin Wagadarikar | Ph.D. | 2010 |
 | Dr. Cristina Fernandez | Ph.D. | 2010 |
 | Dr. Nathan Hagen | Postdoc |  |
 | Dr. Nikos Pitisianis        | Staff                 |      |
 | Dr. Andrew Portnoy | Ph.D. | 2009 |
-| Dr. Renu John | Postdoc | 2006–2008 |
+| [Dr. Renu John](https://bme.iith.ac.in/Renuweb/index.html) | Postdoc | 2006–2008 |
 | Dr. Mohan Shankar | Ph.D. | 2007 |
 | Dr. Yangqia Wang | Postdoc |  |
 | Dr. Scott McCain | Ph.D. | 2007 |
-| Dr. Michael Gehm | Postdoc | 2003–2005 |
+| [Dr. Michael Gehm](https://ece.duke.edu/people/michael-gehm/) | Postdoc | 2003–2005 |
 | Dr. Evan Cull | Ph.D. | 2006 |
 | Dr. John Burchett           |                       |      |
-| Dr. Qi Hao | Ph.D. | 2006 |
+| [Dr. Qi Hao](https://www.sustech.edu.cn/en/faculties/haoqi.html) | Ph.D. | 2006 |
 | James Adelmen               |                       |      |
 | John Bower                  |                       |      |
 | Dr. Unnikrishnan Gopinathan |                       |      |
