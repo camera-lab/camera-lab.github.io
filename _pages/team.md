@@ -46,7 +46,7 @@ title: "Team"
 {% elsif profile.position=='others' %}
 {% assign pos = 'Others' %}
 {% endif %}
-{{ pos }} since {{ profile.joined }}
+{{ pos }}{% if profile.position != 'pi' and profile.joined %} since {{ profile.joined }}{% endif %}
 </span>  
 </p>
 <p style="text-align:left;">
