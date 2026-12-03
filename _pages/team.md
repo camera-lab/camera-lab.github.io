@@ -252,7 +252,7 @@ title: "Team"
 | [Dr. Michael Gehm](https://ece.duke.edu/people/michael-gehm/) | Postdoc | 2003–2005 |
 | Dr. Evan Cull | Ph.D. | 2006 |
 | Dr. John Burchett           |                       |      |
-| Dr. Qi Hao | Ph.D. | 2006 |
+| [Dr. Qi Hao](https://www.sustech.edu.cn/en/faculties/haoqi.html) | Ph.D.; now Professor at SUSTech | 2006 |
 | James Adelmen               |                       |      |
 | John Bower                  |                       |      |
 | Dr. Unnikrishnan Gopinathan |                       |      |

@@ -25,87 +25,16 @@
   </script>
 
   <script>
-    function ShowOrHide(select='inpress') {
-        // var elem = document.getElementById("btn");
-        var x = document.getElementById('inpress');
-        var y = document.getElementById('byyear');
-        var z = document.getElementById('bytype');
-        var w = document.getElementById('bytalk');
-        var u = document.getElementById('bydiscip');
-
-
-        var x_btn = document.getElementById("btn_inpress");
-        var y_btn = document.getElementById("btn_byyear");
-        var z_btn = document.getElementById("btn_bytype");
-        var w_btn = document.getElementById("btn_bytalk");
-        var u_btn = document.getElementById("btn_bydiscip");
-
-
-        // document.getElementById(select).display='block';
-        // document.getElementById("btn_"+select).disabled=true;
-
-        if (select == 'inpress') {          
-            x.style.display = 'block';
-            x_btn.disabled = true; 
-            y.style.display = 'none';
-            y_btn.disabled = false;   
-            z.style.display = 'none';
-            z_btn.disabled = false;   
-            w.style.display = 'none';
-            w_btn.disabled = false;   
-            u.style.display = 'none';
-            u_btn.disabled = false;  
-            // elem.innerHTML = typetxt;
-        } else if (select == 'byyear'){          
-            x.style.display = 'none';
-            x_btn.disabled = false;  
-            y.style.display = 'block';
-            // y_btn.closest('li').addClass('active');   
-            y_btn.disabled = true;
-            z.style.display = 'none';
-            z_btn.disabled = false;  
-            w.style.display = 'none';
-            w_btn.disabled = false;  
-            u.style.display = 'none';
-            u_btn.disabled = false;   
-            // elem.innerHTML = yeartxt;
-        } else if (select == 'bytype'){          
-            x.style.display = 'none';
-            x_btn.disabled = false;  
-            y.style.display = 'none';
-            y_btn.disabled = false;  
-            z.style.display = 'block';
-            z_btn.disabled = true;
-            // z_btn.parents('li').addClass('active').siblings().removeClass('active'); 
-            w.style.display = 'none';
-            w_btn.disabled = false;   
-            u.style.display = 'none';
-            u_btn.disabled = false;  
-        }
-        else if (select == 'bytalk'){          
-            x.style.display = 'none';
-            x_btn.disabled = false;  
-            y.style.display = 'none';
-            y_btn.disabled = false;  
-            z.style.display = 'none';
-            z_btn.disabled = false;
-            w.style.display = 'block';
-            w_btn.disabled = true;  
-            u.style.display = 'none';
-            u_btn.disabled = false;  
-        }
-        else if (select == 'bydiscip'){          
-            x.style.display = 'none';
-            x_btn.disabled = false;  
-            y.style.display = 'none';
-            y_btn.disabled = false;  
-            z.style.display = 'none';
-            z_btn.disabled = false;
-            w.style.display = 'none';
-            w_btn.disabled = false;   
-            u.style.display = 'block';
-            u_btn.disabled = true;   
-        }
+    function ShowOrHide(selected) {
+      const views = ['bytype', 'byyear', 'inpress'];
+      if (!views.includes(selected)) return;
+      views.forEach(function (view) {
+        const panel = document.getElementById(view);
+        const button = document.getElementById('btn_' + view);
+        const active = view === selected;
+        if (panel) panel.style.display = active ? 'block' : 'none';
+        if (button) button.setAttribute('aria-pressed', String(active));
+      });
     }
   </script>
 

@@ -11,21 +11,11 @@ toc: true
 
 Full publication list on [Google Scholar](https://scholar.google.com/citations?hl=en&user=CcSZwTsAAAAJ). Updated through 2026. Patents and duplicate preprint/published records are excluded.
 
-<ul class="nav nav-tabs" style="width:100%; margin: 0 auto;">
-    <li class="active">
-    <a data-toggle="tab"><button id="btn_bytype" onclick="ShowOrHide('bytype')">By Type</button></a>
-    </li>
-    <li class="">
-    <a data-toggle="tab"><button id="btn_byyear" onclick="ShowOrHide('byyear')">By Year</button> </a>
-    </li>
-    <li class="">
-    <a data-toggle="tab"><button id="btn_inpress" onclick="ShowOrHide('inpress')">Preprint</button></a>
-    </li>
-</ul>
-
-<br>
-
-<script>var byyeartext="year";var bytypetext="type";</script>
+<div class="publication-views" role="group" aria-label="Publication view">
+  <button type="button" class="btn btn-default" id="btn_bytype" aria-controls="bytype" aria-pressed="true" onclick="ShowOrHide('bytype')">By Type</button>
+  <button type="button" class="btn btn-default" id="btn_byyear" aria-controls="byyear" aria-pressed="false" onclick="ShowOrHide('byyear')">By Year</button>
+  <button type="button" class="btn btn-default" id="btn_inpress" aria-controls="inpress" aria-pressed="false" onclick="ShowOrHide('inpress')">Preprints</button>
+</div>
 
 {% assign publications = site.data.scholar_publications %}
 {% assign year_groups = publications | group_by: "year" %}
