@@ -2,29 +2,13 @@
 name: Xiao Wang
 position: former_arizona
 avatar: xiaowang.jpg
-email: xwang3@arizona.edu
-scholar: 
-web: https://www.linkedin.com/in/xiaowang-optics/
-linkedin: xiaowang-optics/ 
-github: ShawnWong-wx
 joined: 2021
 ---
 
+## Former graduate researcher
 
+**Arizona Camera Lab · 2021–2026**
 
+Xiao Wang completed his doctoral studies at the University of Arizona in 2026. His dissertation, *Optical Encoding and Computational Reconstruction for Imaging and Sensing*, examined structured illumination, complex-wavefront recovery, and integrated photonic encoding.
 
-
-
-
-## Ph.D. Student
-<i class="fa fa-building"></i> Meinel 106G, Wyant College of Optical Sciences, University of Arizona, 1630 E. University Blvd., Tucson, AZ 85721-0077, USA
-
-
-<hr>
-
-
-
-## Education
-[Linkedin](https://www.linkedin.com/in/xiaowang-optics/)
-
-
+[University of Arizona dissertation defense](https://optics.arizona.edu/events/osc-dissertation-defense-xiao-wang) · [Nature Communications paper](https://doi.org/10.1038/s41467-024-48099-2)

@@ -115,12 +115,11 @@ title: "Team"
 
 | Name             | Role             | Year      |
 | ---------------- | ---------------- | --------- |
-| Greg Nero        | Graduate Student | 2020–2025 |
-| Zhipeng Dong     | Graduate Student | 2021–2026 |
-| Xiao Wang        | Graduate Student | 2021–2026 |
-| Gordon Hageman   | Graduate Student | 2022      |
-| Ahmed Al Ghamdi  | Graduate Student | 2022      |
-| Shengtai Zhu     | Graduate Student | 2023–2026 |
+| [Greg Nero]({{ '/team/greg_nero' | relative_url }})        | Graduate Student | 2020–2025 |
+| [Zhipeng Dong]({{ '/team/zhipeng_dong' | relative_url }})     | Graduate Student | 2021–2026 |
+| [Xiao Wang]({{ '/team/xiao_wang' | relative_url }})        | Graduate Student | 2021–2026 |
+| [Gordon Hageman]({{ '/team/gordon_hageman' | relative_url }})   | Graduate Student | 2022      |
+| [Shengtai Zhu]({{ '/team/shengtai_zhu' | relative_url }})     | Graduate Student | 2023–2026 |
 
 <hr>
 
@@ -129,9 +128,9 @@ title: "Team"
 
 | Name                        | Role                  | Year |
 | --------------------------- | --------------------- | ---- |
-| Chengyu Wang                | Graduate Student      | 2017–2022 |
-| Qian Huang                  | Graduate Student      | 2018–2022 |
-| Minghao Hu                  | Graduate Student      | 2018–2023 |
+| [Chengyu Wang]({{ '/team/chengyu_wang' | relative_url }})                | Graduate Student      | 2017–2022 |
+| [Qian Huang]({{ '/team/qian_huang' | relative_url }})                  | Graduate Student      | 2018–2022 |
+| [Minghao Hu]({{ '/team/minghao_hu' | relative_url }})                  | Graduate Student      | 2018–2023 |
 | Steve Feller                | AWARE project manager |      |
 | Leah Goldsmith              | group administrator   |      |
 | Dr. Mehadi Hassan           |                       | 2017 |
