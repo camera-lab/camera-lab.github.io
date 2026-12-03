@@ -116,11 +116,11 @@ title: "Team"
 | Name             | Role             | Year      |
 | ---------------- | ---------------- | --------- |
 | Greg Nero        | Graduate Student | 2020–2025 |
-| Zhipeng Dong     | Graduate Student | 2021      |
-| Xiao Wang        | Graduate Student | 2021      |
+| Zhipeng Dong     | Graduate Student | 2021–2026 |
+| Xiao Wang        | Graduate Student | 2021–2026 |
 | Gordon Hageman   | Graduate Student | 2022      |
 | Ahmed Al Ghamdi  | Graduate Student | 2022      |
-| Shengtai Zhu     | Graduate Student | 2023–2025 |
+| Shengtai Zhu     | Graduate Student | 2023–2026 |
 
 <hr>
 
