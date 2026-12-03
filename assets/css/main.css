@@ -9710,7 +9710,12 @@ button.close {
   --hku-ece-mist: #f3f8f7;
 }
 
-body { color: var(--hku-ece-ink); background-color: #fff; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--hku-ece-ink);
+  background-color: #fff;
+}
 a, .name { color: var(--hku-ece-teal); }
 a:hover, a:focus, .name:hover, .name:focus { color: var(--hku-ece-green); }
 
