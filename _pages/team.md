@@ -188,7 +188,7 @@ title: "Team"
 | Dr. Geng-Sheng (Alan) Chen   | Ph.D.  | 1993 |
 | Dr. Matt Fetterman           | Ph.D.  |      |
 | Jason Gallicchio             |        |      |
-| Dr. Junpeng Guo              | Ph.D.  | 1998 |
+| [Dr. Junpeng Guo](https://www.uah.edu/nmdc/faculty-staff/junpeng-guo)              | Ph.D.  | 1998 |
 | Dr. Kent Hill                | Ph.D.  | 1995 |
 | Dr.  Jose Jimenez            | Ph.D.  |      |
 | Dr. Andrew J. (A.J.) Johnson | Ph.D.  |      |
