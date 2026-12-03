@@ -9761,13 +9761,23 @@ table > tbody > tr:nth-child(even),
 .table-striped > tbody > tr:nth-of-type(odd) { background-color: var(--hku-ece-mist); }
 
 hr { border-top-color: var(--hku-ece-gold-light); }
-footer {
+/* Match the header palette on both footer layouts. */
+footer.sticky-bottom,
+footer.fixed-bottom {
   color: #fff;
   background-color: var(--hku-ece-green);
   border-top: 3px solid var(--hku-ece-gold);
 }
-footer a, footer a:visited { color: var(--hku-ece-gold-light); }
-footer a:hover, footer a:focus { color: #fff; }
+footer.sticky-bottom a,
+footer.fixed-bottom a { color: #fff; }
+footer.sticky-bottom a:hover,
+footer.sticky-bottom a:focus,
+footer.fixed-bottom a:hover,
+footer.fixed-bottom a:focus {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: var(--hku-ece-gold-light);
+}
 
 /* Match the mobile menu divider and toggle to the navigation palette. */
 @media (max-width: 767px) {
