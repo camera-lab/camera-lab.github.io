@@ -8,14 +8,14 @@
 @import url("https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700,400italic");
 
 html {
-  font-family: sans-serif !important;
+  font-family: var(--site-font, sans-serif);
   -ms-text-size-adjust: 100%;
   -webkit-text-size-adjust: 100%;
 }
 
 
 body {
-  font-family: sans-serif !important;
+  font-family: var(--site-font, sans-serif);
   font-size: 16px;
   height: 100%;
   position: relative;
@@ -141,7 +141,7 @@ code,
 kbd,
 pre,
 samp {
-  font-family: sans-serif !important;
+  font-family: var(--site-font, sans-serif);
   font-size: 1em;
 }
 
@@ -327,7 +327,7 @@ th {
 }
 
 @font-face {
-  font-family: sans-serif !important;
+  font-family: var(--site-font, sans-serif);
   src: url("../assets/fonts/glyphicons-halflings-regular.eot");
   src: url("../assets/fonts/glyphicons-halflings-regular.eot?#iefix") format("embedded-opentype"), url("../assets/fonts/glyphicons-halflings-regular.woff2") format("woff2"), url("../assets/fonts/glyphicons-halflings-regular.woff") format("woff"), url("../assets/fonts/glyphicons-halflings-regular.ttf") format("truetype"), url("../assets/fonts/glyphicons-halflings-regular.svg#glyphicons_halflingsregular") format("svg");
 }
@@ -7579,7 +7579,7 @@ button.close {
   position: absolute;
   z-index: 1070;
   display: block;
-  font-family: sans-serif !important;
+  font-family: var(--site-font, sans-serif);
   font-style: normal;
   font-weight: normal;
   letter-spacing: normal;
@@ -7713,7 +7713,7 @@ button.close {
   display: none;
   max-width: 276px;
   padding: 1px;
-  font-family: sans-serif !important;
+  font-family: var(--site-font, sans-serif);
   font-style: normal;
   font-weight: normal;
   letter-spacing: normal;
@@ -8025,7 +8025,7 @@ button.close {
   width: 20px;
   height: 20px;
   line-height: 1;
-  font-family: sans-serif !important;
+  font-family: var(--site-font, sans-serif);
 }
 
 .carousel-control .icon-prev:before {
@@ -9202,7 +9202,7 @@ button.close {
   .profile .address {
     margin-bottom: 5px;
     margin-top: 5px;
-    font-family: sans-serif !important;
+    font-family: var(--site-font, sans-serif);
     font-size: 1.2rem;
   }
 
@@ -9694,6 +9694,8 @@ button.close {
 
 /* HKU ECE visual palette: HKU Green, deep teal, gold, and white. */
 :root {
+  --site-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "PingFang SC", "Microsoft YaHei", sans-serif;
   --hku-ece-green: #024638;
   --hku-ece-teal: #006b63;
   --hku-ece-gold: #c8a34a;
@@ -9809,3 +9811,15 @@ footer.fixed-bottom a:focus {
   color: #fff;
   background-color: var(--hku-ece-green);
 }
+
+/* Site typography: native system fonts with no additional network requests. */
+.site-page { font-size: 16px; line-height: 1.6; }
+.site-main p { line-height: 1.65; text-align: start; }
+.site-main h1,
+.site-main h2,
+.site-main h3 { line-height: 1.25; font-weight: 650; }
+.site-main h1 { font-size: clamp(1.625em, 2.5vw, 2.125em); }
+.site-main h2 { font-size: 1.375em; }
+.site-main h3 { font-size: 1.125em; }
+.site-page .navbar-brand { font-weight: 650; }
+.site-page .navbar-nav > li > a { font-weight: 500; }
