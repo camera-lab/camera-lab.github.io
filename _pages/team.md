@@ -142,7 +142,8 @@ title: "Team"
 }
 </style>
 
-<div class="alumni-list">
+<div class="alumni-list" markdown="1">
+
 <div class="alumni-column" markdown="1">
 
 ## Former Members of Arizona Camera Lab
@@ -184,6 +185,7 @@ title: "Team"
 | Dr. Remy Tumbar              | Ph.D.  | 2001 |
 
 </div>
+
 <div class="alumni-column" markdown="1">
 
 ## Former Members of DISP
@@ -250,4 +252,5 @@ title: "Team"
 | Zhaochun Xu                 |                       |      |
 
 </div>
+
 </div>
