@@ -108,8 +108,33 @@ title: "Team"
 
 </div>
 
-<br>
-<hr>
+<style>
+.alumni-list {
+  max-width: 50rem;
+  margin-top: 1.5rem;
+}
+.alumni-list h2 {
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+.alumni-list table {
+  width: auto;
+  max-width: 100%;
+  margin: 0 0 1rem;
+}
+.alumni-list th,
+.alumni-list td {
+  padding: 0.2em 0.55em;
+  line-height: 1.35;
+  vertical-align: top;
+}
+.alumni-list th:last-child,
+.alumni-list td:last-child {
+  white-space: nowrap;
+}
+</style>
+
+<div class="alumni-list" markdown="1">
 
 ## Former Members of Arizona Camera Lab
 
@@ -121,7 +146,6 @@ title: "Team"
 | [Gordon Hageman]({{ '/team/gordon_hageman' | relative_url }})   | Graduate Student | 2022      |
 | [Shengtai Zhu]({{ '/team/shengtai_zhu' | relative_url }})     | Graduate Student | 2023–2026 |
 
-<hr>
 
 ## Former Members of DISP
 
@@ -186,7 +210,7 @@ title: "Team"
 | Dr. Yunhui Zheng            |                       | 2005 |
 | Zhaochun Xu                 |                       |      |
 
-<hr>
+
 ## Former Members of Photonic Systems Group
 
 
@@ -214,3 +238,5 @@ title: "Team"
 | Marc Talbot                  |        |      |
 | Dr. Richard Tarkka           | Ph.D.  |      |
 | Dr. Remy Tumbar              | Ph.D.  | 2001 |
+
+</div>
