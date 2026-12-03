@@ -172,6 +172,7 @@ title: "Team"
 | [Dr. Xiao Wang]({{ '/team/xiao_wang' | relative_url }})        | Graduate Student | 2021–2026 |
 | [Gordon Hageman]({{ '/team/gordon_hageman' | relative_url }})   | Graduate Student | 2022      |
 | [Dr. Shengtai Zhu]({{ '/team/shengtai_zhu' | relative_url }})     | Graduate Student | 2023–2026 |
+| [Ni Chen](https://ni-chen.github.io/) | Research Faculty | 2024 |
 
 ## Former Members of Photonic Systems Group
 
