@@ -34,6 +34,7 @@ jobs:
         run: bundle exec jekyll build
         env:
           JEKYLL_ENV: production
+          PAGES_REPO_NWO: camera-lab/camera-lab.github.io
 
       - name: Publish gh-pages branch
         uses: peaceiris/actions-gh-pages@v4
