@@ -164,7 +164,7 @@ title: "Team"
 | ---------------------------- | ------ | ---- |
 | Eric Abbott                  | M.Sc   |      |
 | Dr. Michal Balberg           | Ph.D.  |      |
-| [Dr. George Barbastathis](https://ilpstex.mit.edu/content/faculty-profiles/george-barbastathis) | Postdoc (UIUC) |  |
+| [Dr. George Barbastathis](https://ilpstex.mit.edu/content/faculty-profiles/george-barbastathis) | Postdoc |  |
 | Dr. Scott Basinger           | Ph.D.  | 1996 |
 | Colin Byrne                  |        |      |
 | Dr. Geng-Sheng (Alan) Chen   | Ph.D.  | 1993 |
