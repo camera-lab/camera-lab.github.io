@@ -122,6 +122,8 @@ title: "Team"
   }
 }
 .alumni-list h2 {
+  font-size: 1.125em;
+  line-height: 1.3;
   margin-top: 1.25rem;
   margin-bottom: 0.5rem;
 }
