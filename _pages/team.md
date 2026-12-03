@@ -180,8 +180,8 @@ title: "Team"
 | Name                         | Role / Degree | Year |
 | ---------------------------- | ------ | ---- |
 | Eric Abbott                  | M.Sc   |      |
-| Dr. Michal Balberg           | Ph.D.  |      |
-| [Dr. George Barbastathis](https://ilpstex.mit.edu/content/faculty-profiles/george-barbastathis) | Postdoc |  |
+| [Dr. Michal Balberg](https://stg.ric.org.il/wp-content/uploads/2020/11/Michal_Balberg_CV_Nov2020_publish.pdf) | Postdoc | 1998–2001 |
+| [Dr. George Barbastathis](https://arts.mit.edu/cast/symposia/being-material/participants/george-barbastathis/) | Postdoc | 1997–1999 |
 | Dr. Scott Basinger           | Ph.D.  | 1996 |
 | Colin Byrne                  |        |      |
 | Dr. Geng-Sheng (Alan) Chen   | Ph.D.  | 1993 |
@@ -207,6 +207,8 @@ title: "Team"
 
 ## Former Members of DISP
 
+[Source: Duke DISP alumni and thesis records](https://disp.duke.edu/people/alumni). A single year may indicate degree completion or a documented roster year; ranges indicate documented membership or appointment periods.
+
 
 | Name                        | Role                  | Year |
 | --------------------------- | --------------------- | ---- |
@@ -215,48 +217,48 @@ title: "Team"
 | [Minghao Hu]({{ '/team/minghao_hu' | relative_url }})                  | Graduate Student      | 2018–2023 |
 | Steve Feller                | AWARE project manager |      |
 | Leah Goldsmith              | group administrator   |      |
-| Dr. Mehadi Hassan           |                       | 2017 |
-| Dr. Ruoyu Zhu               |                       | 2017 |
-| Dr. Daniel Marks            |                       | 2001 |
+| Dr. Mehadi Hassan | Ph.D. | 2017 |
+| Dr. Ruoyu Zhu | Ph.D. | 2017 |
+| Dr. Daniel Marks | Ph.D. (Illinois) | 2001 |
 | Dr. Joel Greenberg          | CAXI program leader   |      |
-| Dr. Ken MacCabe             |                       | 2014 |
+| Dr. Ken MacCabe | Ph.D. (UNC) | 2014 |
 | Paul Vosburgh               | instrument maker      |      |
-| Dr. Kalyani Krishnamurthy   | postdoc               |      |
-| Dr. Jun Niu                 | postdoc               |      |
-| Dr. Sean Pang               | postdoc               |      |
-| Dr. Alex Mrozack            |                       | 2014 |
-| Dr. Evan Chen               |                       | 2015 |
-| Dr. Tsung Han Tsai          |                       | 2016 |
-| Dr. Andrew Holmgren         |                       | 2016 |
-| Dr. Patrick Llull           |                       | 2016 |
+| Dr. Kalyani Krishnamurthy | Postdoc |  |
+| Dr. Jun Niu | Postdoc |  |
+| [Dr. Sean Pang](https://creol.ucf.edu/wp-content/uploads/sites/2/2018/10/AnnualReport2015.pdf#page=41) | Postdoc |  |
+| Dr. Alex Mrozack | Ph.D. | 2014 |
+| Dr. Evan Chen | Ph.D. | 2015 |
+| Dr. Tsung Han Tsai | Ph.D. | 2016 |
+| Dr. Andrew Holmgren | Ph.D. | 2016 |
+| Dr. Patrick Llull | Ph.D. | 2016 |
 | Lauren Bange                |                       |      |
-| Dr. Orges Furxhi            | postdoc               |      |
+| Dr. Orges Furxhi | Postdoc |  |
 | Sally Gewalt                | Senior Staff          |      |
 | Joanna Clark                | Staff                 |      |
-| Dr. David Kittle            |                       | 2013 |
+| Dr. David Kittle | Ph.D. | 2013 |
 | Dr. Amar Chawla             | Staff                 |      |
-| Dr. Se Hoon Lim             |                       | 2012 |
-| Dr. Joonku Hahn             | postdoc               |      |
-| Dr. Kerkil Choi             | postdoc               |      |
-| Dr. Ashwin Wagadarikar      |                       | 2010 |
-| Dr. Cristina Fernandez      |                       | 2010 |
-| Dr. Nathan Hagen            | postdoc               |      |
+| Dr. Se Hoon Lim | Ph.D. | 2012 |
+| [Dr. Joonku Hahn](https://research.knu.ac.kr/en/persons/joonku-hahn/) | Postdoc | 2009–2011 |
+| Dr. Kerkil Choi | Postdoc |  |
+| Dr. Ashwin Wagadarikar | Ph.D. | 2010 |
+| Dr. Cristina Fernandez | Ph.D. | 2010 |
+| Dr. Nathan Hagen | Postdoc |  |
 | Dr. Nikos Pitisianis        | Staff                 |      |
-| Dr. Andrew Portnoy          |                       | 2009 |
-| Dr. Renu John               | postdoc               |      |
-| Dr. Mohan Shankar           |                       | 2007 |
-| Dr. Yangqia Wang            | postdoc               |      |
-| Dr. Scott McCain            |                       | 2007 |
-| Dr. Michael Gehm            | postdoc               |      |
-| Dr. Evan Cull               |                       | 2006 |
+| Dr. Andrew Portnoy | Ph.D. | 2009 |
+| [Dr. Renu John](https://bme.iith.ac.in/Renuweb/index.html) | Postdoc | 2006–2008 |
+| Dr. Mohan Shankar | Ph.D. | 2007 |
+| Dr. Yangqia Wang | Postdoc |  |
+| Dr. Scott McCain | Ph.D. | 2007 |
+| [Dr. Michael Gehm](https://ece.duke.edu/people/michael-gehm/) | Postdoc | 2003–2005 |
+| Dr. Evan Cull | Ph.D. | 2006 |
 | Dr. John Burchett           |                       |      |
-| Dr. Qi Hao                  |                       | 2006 |
+| Dr. Qi Hao | Ph.D. | 2006 |
 | James Adelmen               |                       |      |
 | John Bower                  |                       |      |
 | Dr. Unnikrishnan Gopinathan |                       |      |
 | David Kowalski              |                       |      |
 | Dr. Santosh Narayankhedkar  |                       |      |
-| Dr. Prasant Potuluri        |                       | 2004 |
+| Dr. Prasant Potuluri | Ph.D. | 2004 |
 | Adam Saltzman               |                       |      |
 | Harsha Setty                |                       |      |
 | Dr. Alan Shang              |                       |      |
@@ -265,7 +267,7 @@ title: "Team"
 | Lin Wang                    |                       |      |
 | Zhanglei Wang               |                       |      |
 | Mingbo Xu                   |                       |      |
-| Dr. Yunhui Zheng            |                       | 2005 |
+| Dr. Yunhui Zheng | Ph.D. | 2005 |
 | Zhaochun Xu                 |                       |      |
 
 </div>
