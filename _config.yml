@@ -14,6 +14,7 @@ description: >
   Camera Lab at The University of Hong Kong, led by Professor David J. Brady.
 baseurl: 
 url: https://camera-lab.github.io
+repository: camera-lab/camera-lab.github.io
 last_updated: true # set to true if you want to display last updated in the footer
 future : true
 
