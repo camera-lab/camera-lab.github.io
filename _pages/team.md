@@ -167,11 +167,11 @@ title: "Team"
 
 | Name             | Role             | Year      |
 | ---------------- | ---------------- | --------- |
-| [Greg Nero]({{ '/team/greg_nero' | relative_url }})        | Graduate Student | 2020–2025 |
-| [Zhipeng Dong]({{ '/team/zhipeng_dong' | relative_url }})     | Graduate Student | 2021–2026 |
-| [Xiao Wang]({{ '/team/xiao_wang' | relative_url }})        | Graduate Student | 2021–2026 |
+| [Dr. Greg Nero]({{ '/team/greg_nero' | relative_url }})        | Graduate Student | 2020–2025 |
+| [Dr. Zhipeng Dong]({{ '/team/zhipeng_dong' | relative_url }})     | Graduate Student | 2021–2026 |
+| [Dr. Xiao Wang]({{ '/team/xiao_wang' | relative_url }})        | Graduate Student | 2021–2026 |
 | [Gordon Hageman]({{ '/team/gordon_hageman' | relative_url }})   | Graduate Student | 2022      |
-| [Shengtai Zhu]({{ '/team/shengtai_zhu' | relative_url }})     | Graduate Student | 2023–2026 |
+| [Dr. Shengtai Zhu]({{ '/team/shengtai_zhu' | relative_url }})     | Graduate Student | 2023–2026 |
 
 ## Former Members of Photonic Systems Group
 
