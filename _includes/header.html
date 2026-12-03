@@ -1,4 +1,4 @@
-<div class="navbar navbar-default navbar-fixed-top" role="navigation">
+<nav class="navbar navbar-default navbar-fixed-top" aria-label="Main navigation">
 	<div class="container-fluid">
 		<div class="navbar-header">
 			<button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
@@ -12,15 +12,14 @@
 		</div>
 		<div class="collapse navbar-collapse" id="navbar-collapse-1">
 			<ul class="nav navbar-nav navbar-right">
-				<li><a href="{{ site.url }}{{ site.baseurl }}/">Home</a></li>
-				<li><a href="{{ site.url }}{{ site.baseurl }}/team">Team</a></li>
-				<li><a href="{{ site.url }}{{ site.baseurl }}/publications/">Publications</a></li>
-				<li><a href="{{ site.url }}{{ site.baseurl }}/vacancies/">Vacancies</a></li>
-				<!-- <li><a href="{{ site.url }}{{ site.baseurl }}/research">Research</a></li> -->
-				<li><a href="{{ site.url }}{{ site.baseurl }}/project">Projects</a></li>
-				<li><a href="{{ site.url }}{{ site.baseurl }}/courses">Courses</a></li>				
-
-			</ul>
+                {% assign nav_labels = 'Home|Team|Publications|Vacancies|Projects|Courses' | split: '|' %}
+                {% assign nav_paths = '/|/team|/publications/|/vacancies/|/project/|/courses/' | split: '|' %}
+                {% assign current_path = page.url | remove: 'index.html' %}
+                {% for label in nav_labels %}
+                  {% assign path = nav_paths[forloop.index0] %}
+                  <li><a href="{{ site.url }}{{ site.baseurl }}{{ path }}"{% if current_path == path %} aria-current="page"{% endif %}>{{ label }}</a></li>
+                {% endfor %}
+            </ul>
 		</div>
 	</div>
-</div>
+</nav>

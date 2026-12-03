@@ -1,7 +1,7 @@
 ---
 title: "Camera Lab"
 layout: homelay
-excerpt: "AISI"
+excerpt: "The Camera Lab at The University of Hong Kong develops computational imaging systems, optical designs, and reconstruction algorithms."
 sitemap: false
 permalink: /
 ---

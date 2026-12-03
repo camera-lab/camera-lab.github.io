@@ -5,7 +5,6 @@
  * Licensed under MIT (https://github.com/twbs/bootstrap/blob/master/LICENSE)
  */
 /*! normalize.css v3.0.3 | MIT License | github.com/necolas/normalize.css */
-@import url("https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700,400italic");
 
 html {
   font-family: var(--site-font, sans-serif);
@@ -9823,3 +9822,31 @@ footer.fixed-bottom a:focus {
 .site-main h3 { font-size: 1.125em; }
 .site-page .navbar-brand { font-weight: 650; }
 .site-page .navbar-nav > li > a { font-weight: 500; }
+
+/* Keyboard navigation and current-page indication. */
+.skip-link {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1100;
+  padding: 0.5em 0.8em;
+  background: #fff;
+  color: var(--hku-ece-green);
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: translateY(0); }
+.site-page a:focus-visible,
+.site-page button:focus-visible {
+  outline: 2px solid var(--hku-ece-teal);
+  outline-offset: 2px;
+}
+.navbar-default a:focus-visible,
+.navbar-default button:focus-visible {
+  outline-color: var(--hku-ece-gold-light);
+  outline-offset: -2px;
+}
+.navbar-default .navbar-nav > li > a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-color: var(--hku-ece-gold-light);
+  text-underline-offset: 0.3em;
+}
