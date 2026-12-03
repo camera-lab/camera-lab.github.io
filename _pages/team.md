@@ -112,8 +112,8 @@ title: "Team"
 .alumni-list {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 0 2rem;
-  margin-top: 1.5rem;
+  gap: 0 2.4rem;
+  margin: 2rem 0 3rem;
 }
 @media (min-width: 768px) {
   .alumni-list {
@@ -122,26 +122,41 @@ title: "Team"
   }
 }
 .alumni-list h2 {
-  font-size: 1.125em;
+  font-size: 1.06em;
   line-height: 1.3;
-  margin-top: 1.25rem;
-  margin-bottom: 0.5rem;
+  margin: 1.5rem 0 0.65rem;
 }
 .alumni-list table {
-  width: auto;
-  max-width: 100%;
-  margin: 0 0 1rem;
+  width: 100%;
+  margin: 0 0 1.4rem;
+  border: 1px solid #d9e5e1;
+  font-size: 0.94em;
 }
 .alumni-list th,
 .alumni-list td {
-  padding: 0.2em 0.55em;
+  padding: 0.34em 0.65em;
   line-height: 1.35;
+  text-align: left;
   vertical-align: top;
+  border: 0;
+  border-bottom: 1px solid #d9e5e1;
+  overflow-wrap: anywhere;
 }
+.alumni-list th {
+  background-color: var(--hku-ece-green);
+  color: #fff;
+  font-weight: 600;
+}
+.alumni-list th:first-child { width: 52%; }
 .alumni-list th:last-child,
 .alumni-list td:last-child {
+  width: 1%;
+  text-align: right;
   white-space: nowrap;
+  font-variant-numeric: tabular-nums;
 }
+.alumni-list tbody tr:nth-child(even) { background-color: var(--hku-ece-mist); }
+.alumni-list td a { text-underline-offset: 0.15em; }
 </style>
 
 <div class="alumni-list" markdown="1">
