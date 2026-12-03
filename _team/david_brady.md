@@ -4,17 +4,18 @@ position: pi
 avatar: dbrady.jpg
 twitter:
 github: djbrady
-email: djbrady@email.arizona.edu
+email: dbrady@hku.hk
 scholar: https://scholar.google.com/citations?hl=en&authuser=1&user=CcSZwTsAAAAJ
-joined: 2019
+web: https://ece.hku.hk/people/dbrady/
+joined: 2026
 ---
 
 
 
-## J.W. and H.M. Goodman Endowed Chair Professor 
+## Chair Professor of Visual Computing
 
-<i class="fa fa-building"></i> Meinel 429, College of Optical Sciences, University of Arizona, 1630 E. University Blvd., Tucson, AZ 85721<br>
-<i class="fa fa-phone"></i> +1 (520) 626-1078<br>
+<i class="fa fa-building"></i> CB-601C, Department of Electrical and Computer Engineering, The University of Hong Kong<br>
+<i class="fa fa-phone"></i> +852 3917 5363<br>
 
 
 <hr>
@@ -22,7 +23,9 @@ joined: 2019
 
 ## Employment
 
-- J.W. and H.M. Goodman Endowed Chair in Optical Sciences, University of Arizona, Wyant College of Optical Sciences, 2021-present
+- Chair Professor of Visual Computing, Department of Electrical and Computer Engineering, The University of Hong Kong, 2026-present
+- Director, Center for Computational Imaging, The University of Hong Kong, 2026-present
+- J.W. and H.M. Goodman Endowed Chair in Optical Sciences, University of Arizona, Wyant College of Optical Sciences, 2021-2026
 - Michael J. Fitzpatrick Professor of Photonics: Duke University, Pratt School of Engineering, 2009-2020
 - Professor of Electrical and Computer Engineering: Duke Kunshan University, 2016-2019
 - Addy Family Professor of Electrical & Computer Engineering: Duke University, Pratt School of Engineering, 2002-2007
@@ -37,16 +40,19 @@ joined: 2019
 
 ## Awards and Honors
 
-- SPIE: Dennis Gabor Award. 2013
-- IEEE: Fellow, 2009
+- Optica: Emmett Leith Medal, 2023
+- SPIE: Dennis Gabor Award, 2013
+- IEEE: Life Fellow
 - SPIE: Fellow, 2007
-- OSA: Fellow, 2003
+- Optica (OSA): Fellow, 2003
 
 
 
 ## Research Summary
 
-Brady focuses on computational imaging. Brady led the joint Duke University and University of Arizona team that built the world’s first gigapixel camera in 2012. His subsequent work has focused on reducing the size, weight, power and cost of gigapixel cameras while also improving depth of field, color fidelity, frame frame rate and other measures of image quality. Brady’s current work focuses on aperture synthesis and interferometric super-resolution techniques to continue to push the physical limits of optical sensing. His lab relies heavily on artificial neural networks for camera system control, data management and image estimation. He has also pioneered compressive tomographic imaging systems for efficient hyperspectral, high frame rate, x-ray and millimeter wave imaging.
+Brady's research focuses on computational imaging, super cameras, snapshot compressive imaging, and holographic tensor processing. He led the AWARE program that developed the world's first gigapixel-scale video cameras and pioneered snapshot compressive imaging for efficient capture of multidimensional signals, including spectral, ultrafast, x-ray, terahertz, and tomographic data. At HKU, he leads the Center for Computational Imaging, with current work spanning super cameras and large-scale visual neural processing.
+
+Brady joined HKU in 2026 after faculty appointments at the University of Illinois, Duke University, and the University of Arizona. He is Co-Editor-in-Chief of *Photonix Imaging* and an Associate Editor of *Optica*. His books include *Computational Optical Imaging* (SPIE, 2025) and *Optical Imaging and Spectroscopy* (Wiley-OSA, 2009).
 
 
 ## Education

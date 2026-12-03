@@ -9712,3 +9712,68 @@ button.close {
     font-size: 0px !important;
   }
 }
+
+/* HKU ECE visual palette: HKU Green, deep teal, gold, and white. */
+:root {
+  --hku-ece-green: #024638;
+  --hku-ece-teal: #006b63;
+  --hku-ece-gold: #c8a34a;
+  --hku-ece-gold-light: #ead9a5;
+  --hku-ece-ink: #253734;
+  --hku-ece-mist: #f3f8f7;
+}
+
+body { color: var(--hku-ece-ink); background-color: #fff; }
+a, .name { color: var(--hku-ece-teal); }
+a:hover, a:focus, .name:hover, .name:focus { color: var(--hku-ece-green); }
+
+.navbar-default {
+  background-color: var(--hku-ece-green);
+  border-color: var(--hku-ece-gold);
+  border-bottom-width: 3px;
+}
+.navbar-default .navbar-brand,
+.navbar-default .navbar-nav > li > a { color: #fff; }
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-brand:focus,
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > li > a:focus,
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus {
+  color: var(--hku-ece-gold-light);
+  background-color: rgba(0, 0, 0, 0.12);
+}
+.navbar-default .navbar-toggle { border-color: var(--hku-ece-gold-light); }
+.navbar-default .navbar-toggle .icon-bar { background-color: #fff; }
+
+h1, h2, h3, h4, h5, h6 { color: var(--hku-ece-green); }
+h2 { border-left: 4px solid var(--hku-ece-gold); padding-left: 0.65rem; }
+
+.btn-primary {
+  color: #fff;
+  background-color: var(--hku-ece-green);
+  border-color: var(--hku-ece-green);
+}
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active {
+  background-color: var(--hku-ece-teal);
+  border-color: var(--hku-ece-teal);
+}
+
+table > thead > tr > th,
+.table > thead > tr > th {
+  color: #fff;
+  background-color: var(--hku-ece-green);
+  border-color: var(--hku-ece-gold);
+}
+table > tbody > tr:nth-child(even),
+.table-striped > tbody > tr:nth-of-type(odd) { background-color: var(--hku-ece-mist); }
+
+hr { border-top-color: var(--hku-ece-gold-light); }
+footer {
+  color: #fff;
+  background-color: var(--hku-ece-green);
+  border-top: 3px solid var(--hku-ece-gold);
+}
+footer a, footer a:visited { color: var(--hku-ece-gold-light); }
+footer a:hover, footer a:focus { color: #fff; }
