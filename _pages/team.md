@@ -170,11 +170,11 @@ title: "Team"
 
 | Name             | Role             | Year      |
 | ---------------- | ---------------- | --------- |
-| [Dr. Greg Nero]({{ '/team/greg_nero' | relative_url }})        | Graduate Student | 2020–2025 |
-| [Dr. Zhipeng Dong]({{ '/team/zhipeng_dong' | relative_url }})     | Graduate Student | 2021–2026 |
-| [Dr. Xiao Wang]({{ '/team/xiao_wang' | relative_url }})        | Graduate Student | 2021–2026 |
-| [Gordon Hageman]({{ '/team/gordon_hageman' | relative_url }})   | Graduate Student | 2022      |
-| [Dr. Shengtai Zhu]({{ '/team/shengtai_zhu' | relative_url }})     | Graduate Student | 2023–2026 |
+| [Dr. Greg Nero](https://camera-lab.github.io/team/greg_nero.html)        | Graduate Student | 2020–2025 |
+| [Dr. Zhipeng Dong](https://camera-lab.github.io/team/zhipeng_dong.html)     | Graduate Student | 2021–2026 |
+| [Dr. Xiao Wang](https://camera-lab.github.io/team/xiao_wang.html)        | Graduate Student | 2021–2026 |
+| [Gordon Hageman](https://camera-lab.github.io/team/gordon_hageman.html)   | Graduate Student | 2022      |
+| [Dr. Shengtai Zhu](https://camera-lab.github.io/team/shengtai_zhu.html)     | Graduate Student | 2023–2026 |
 | [Dr. Ni Chen](https://ni-chen.github.io/) | Research Faculty | 2024 |
 
 ## Former Members of Photonic Systems Group
@@ -214,9 +214,9 @@ title: "Team"
 
 | Name                        | Role                  | Year |
 | --------------------------- | --------------------- | ---- |
-| [Dr. Chengyu Wang]({{ '/team/chengyu_wang' | relative_url }})                | Graduate Student      | 2017–2022 |
-| [Dr. Qian Huang]({{ '/team/qian_huang' | relative_url }})                  | Graduate Student      | 2018–2022 |
-| [Dr. Minghao Hu]({{ '/team/minghao_hu' | relative_url }})                  | Graduate Student      | 2018–2023 |
+| [Dr. Chengyu Wang](https://camera-lab.github.io/team/chengyu_wang.html)                | Graduate Student      | 2017–2022 |
+| [Dr. Qian Huang](https://camera-lab.github.io/team/qian_huang.html)                  | Graduate Student      | 2018–2022 |
+| [Dr. Minghao Hu](https://camera-lab.github.io/team/minghao_hu.html)                  | Graduate Student      | 2018–2023 |
 | Steve Feller                | AWARE project manager |      |
 | Leah Goldsmith              | group administrator   |      |
 | Dr. Mehadi Hassan | Ph.D. | 2017 |
