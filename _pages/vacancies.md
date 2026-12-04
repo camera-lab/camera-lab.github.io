@@ -48,11 +48,5 @@ Applicants should state their preferred dates and expected duration. Longer plac
 
 ## How to apply
 
-Please email [Prof. David J. Brady](mailto:dbrady@hku.hk) at [dbrady@hku.hk](mailto:dbrady@hku.hk) with:
-
-- the position of interest in the email subject;
-- a curriculum vitae;
-- a brief description of research interests and relevant experience;
-- academic transcripts for student and internship applications; and
-- representative publications, code, portfolio, or project work where applicable.
+Please email Prof. David J. Brady at [dbrady@hku.hk](mailto:dbrady@hku.hk)
 
